@@ -78,17 +78,21 @@ end
 heres all the data you can get/set in a button:
 ```lua
 model --model
-groupRoot=nil, --if this object is disabled, so will the button
+groupRoot --if this object is disabled, so will the button, can be set to nil
 area --table
 wasPressed --boolean
 isPressed --boolean
 hovering --boolean
+disabled --boolean
 pressed_function --function
 released_function --function
-metadata={
-    id --integer
+dynamicValues={ --values that should not be changed, because they change by themselves
+    id --integer          used for matching button stuffs
+    lastArea --table      used to check if the area for the button changed
 }
 ```
 note that to disable the button, you have to set `groupRoot` to a group, and when that group gets disabled, the button will also be, `groupRoot` can be the same value as `model`, but if the parent of the button was disabled, the button wont be.
+
+but if the `groupRoot` is set to nil, the button will simply be enabled.
 
 congratulations, we've just made an awesome and functional beautiful button, and you know how this script works, you are a certified UI enjoyer now, now go make HUDs using this and Figura!
