@@ -22,11 +22,11 @@ even though its easily understandable, ill still explain on how this code works,
 FIrst off, we need a button model, its really simple, just follow this layout:
 
 ```
-buttonName1
- ├ pressed1
- │  └ cube
- └ idle1
-    └ cube
+📁buttonName1
+ ├📁pressed1
+ │ └🧊cube
+ └📁idle1
+   └🧊cube
 ```
 
 **make sure to have the numbers at the end the same number and always have a number at the end**
