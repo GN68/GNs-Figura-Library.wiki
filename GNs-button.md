@@ -76,6 +76,7 @@ end
 heres all the data you can get/set in a button:
 ```lua
 model --model
+groupRoot=nil, --if this object is disabled, so will the button
 area --table
 wasPressed --boolean
 isPressed --boolean
