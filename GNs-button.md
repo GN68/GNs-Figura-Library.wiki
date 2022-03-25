@@ -87,6 +87,6 @@ metadata={
     id --integer
 }
 ```
-also the button dosent work when its hidden using `setEnabled()`
+note that to disable the button, you have to set `groupRoot` to a group, and when that group gets disabled, the button will also be, `groupRoot` can be the same value as `model`, but if the parent of the button was disabled, the button wont be.
 
 congratulations, we've just made an awesome and functional beautiful button, and you know how this script works, you are a certified UI enjoyer now, now go make HUDs using this and Figura!
