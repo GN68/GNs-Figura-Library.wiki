@@ -1,4 +1,3 @@
-# GN's Button Library
 this script does the hard parts of making a button for you, and makes it easier to make buttons, how easy it is?
 really god damn easy:
 
