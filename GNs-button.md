@@ -58,7 +58,6 @@ the 1st/2nd two values means the button is 64 UI pixels behind the x axis and at
 the 3nd/4rd means the button is 64x64 big,
 and the 5th/6th means they are anchored to the top right of the screen
 
-# GNs Button UI library
 after we declared they exist, we need to tell the script what its gonna do when its pressed or released, both of these are **optional** so you dont have to put a function, just when you need it
 
 we add one like so
