@@ -1,3 +1,4 @@
+### preview
 this script does the hard parts of making a button for you, and makes it easier to make buttons, how easy it is?
 really god damn easy:
 
@@ -13,8 +14,10 @@ function player_init()
     end
 end
 ```
-
+### breakdown
 even though its easily understandable, ill still explain on how this code works, how to make a button model and how to declare buttons in scripts yourself,
+
+### button model
 
 FIrst off, we need a button model, its really simple, just follow this layout:
 
@@ -30,7 +33,7 @@ buttonName1
 make sure to put the group in a HUD group as well, so its gonna be on screen
 
 now that we have ourselves a model, lets tell the script that its a button,
-
+### button script
 To declare the group into a button you call in `player_init()`
 ```lua
 button.new(<buton_name>,<model_path>)
@@ -71,7 +74,7 @@ myButton.released_function = function ()
     log("ive been released")
 end
 ```
-
+### info
 heres all the data you can get/set in a button:
 ```lua
 model --model
