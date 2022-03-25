@@ -95,4 +95,10 @@ note that to disable the button, you have to set `groupRoot` to a group, and whe
 
 but if the `groupRoot` is set to nil, the button will simply be enabled.
 
+### settings
+```lua
+showButtonAreas -- shows the area of the buttons,
+NOTE: the model needs to have a group called `HUD_DEBUG` for this setting to work
+```
+
 congratulations, we've just made an awesome and functional beautiful button, and you know how this script works, you are a certified UI enjoyer now, now go make HUDs using this and Figura!
