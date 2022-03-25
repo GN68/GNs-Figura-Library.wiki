@@ -19,13 +19,13 @@ even though its easily understandable, ill still explain on how this code works,
 
 FIrst off, we need a button model, its really simple, just follow this layout:
 
-
-<:bb_group:881777907259801631>buttonName1
-├ <:bb_group:881777907259801631>pressed1
-│  └ <:bb_cube:881777907645677568>cube
-└ <:bb_group:881777907259801631>idle1
-    └ <:bb_cube:881777907645677568>cube
-
+```
+buttonName1
+ ├ pressed1
+ │  └ cube
+ └ idle1
+    └ cube
+```
 
 **make sure to have the numbers at the end the same number and always have a number at the end**
 make sure to put the group in a HUD group as well, so its gonna be on screen
