@@ -89,6 +89,16 @@ myButton.released_function = function ()
 end
 ```
 ***
+### Labels
+theres a build in label support for buttons (version 0.5+)
+it can be accessed in `button.label`  
+the text in the label can be changed in `button.label.text`  
+the text in the label can only be `string`  
+if you want to change the colors using `jsons` you can change them in  
+`button.label.pressed.format` or `button.label.idle.format`  
+  
+  check the [[Aditional Info]] for more info about the button metadata layout.
+***
 ### Aditional Info
 heres all the data you can get/set in a button:
 ```lua
