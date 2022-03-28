@@ -2,4 +2,4 @@
 this is a place to look for when you don't know how to use the snippets ive made
 
 ## table of contents
-* [[GN's Button Library]]
+* [[GN's UI Library]]
